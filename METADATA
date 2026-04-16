@@ -8,11 +8,12 @@ third_party {
     type: HOMEPAGE
     value: "https://hyperrealm.github.io/libconfig/"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/hyperrealm/libconfig.git"
+    version: "525922a6b49ca19235cdf307376e7c9c539d1b93"
+    closest_version: "v1.7.3"
   }
-  version: "v1.7.3"
   last_upgrade_date { year: 2021 month: 7 day: 14 }
   license_type: RESTRICTED
 }
